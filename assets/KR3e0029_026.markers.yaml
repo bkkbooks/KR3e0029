@@ -8,6 +8,7 @@ markers:
   - {type: line-break, offset: 0, content: '', id: KR3e0029_SBCK_026-1a01}
   - {type: substitution, offset: 0, original: 甖, replacement: 罌, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-18654}}
   - {type: punctuation, offset: 3, content: (, id: KR3e0029_krp_026-bkkpn1}
+  - {type: 'voice:problem', offset: 3, length: 0, id: KR3e0029_bkk_026-bkkvprob1, source: parens, bucket: front, code: unmatched-open, message: unmatched '(' at offset 3}
   - {type: punctuation, offset: 4, content: /, id: KR3e0029_krp_026-bkkpn2}
   body:
   - {type: punctuation, offset: 0, content: ), id: KR3e0029_krp_026-bkkpn1}
@@ -16,6 +17,7 @@ markers:
       ', id: KR3e0029_krp_026-bkkkrnewl1}
   - {type: line-break, offset: 0, content: '', id: KR3e0029_SBCK_026-1a02}
   - {type: indent, offset: 0, content: 　　　, id: KR3e0029_krp_026-bkkind1}
+  - {type: 'voice:problem', offset: 0, length: 0, id: KR3e0029_bkk_026-bkkvprob2, source: parens, bucket: body, code: stray-close, message: unexpected ')' at offset 0 with no matching '('}
   - {type: 'kr:newline', offset: 8, content: '
 
       ', id: KR3e0029_krp_026-bkkkrnewl2}
@@ -1779,4 +1781,4 @@ markers:
 
       ', id: KR3e0029_krp_026-bkkkrnewl217}
   back: []
-hash: sha256:e2929f0d1f6701063f9d6c1a6d839b4193dead17d1d92102f172f949d2972656
+hash: sha256:3c20309274c959fff3d347330c0b8d98da46b7140e1c6932be8340b877815c54

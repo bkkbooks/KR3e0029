@@ -1850,6 +1850,7 @@ markers:
       ', id: KR3e0029_krp_012-bkkkrnewl215}
   - {type: line-break, offset: 6364, content: '', id: KR3e0029_SBCK_012-13a03}
   - {type: punctuation, offset: 6366, content: (, id: KR3e0029_krp_012-bkkpn536}
+  - {type: 'voice:problem', offset: 6366, length: 17, id: KR3e0029_bkk_012-bkkvprob1, source: parens, bucket: body, code: expected-close, message: 'expected '')'' after ''('' at offset 6366, got ''('' at offset 6383'}
   - {type: substitution, offset: 6375, original: 嫰, replacement: 嫩, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17710}}
   - {type: punctuation, offset: 6377, content: /, id: KR3e0029_krp_012-bkkpn537}
   - {type: 'kr:non-cjk', offset: 6381, content: '[', id: KR3e0029_krp_012-bkkkrnonc5}
@@ -9172,4 +9173,4 @@ markers:
 
       ', id: KR3e0029_krp_012-bkkkrnewl1085}
   back: []
-hash: sha256:fc74e128db89615eb4d2702a05112cf374352a2aa707f7aa904d1b6f6dc95f4a
+hash: sha256:ffa466abd2fa0488efb3f5ac70964aa3640852536d2caad96e0d86ec0710fe69

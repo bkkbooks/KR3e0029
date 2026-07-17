@@ -8,6 +8,7 @@ markers:
   - {type: line-break, offset: 0, content: '', id: KR3e0029_SBCK_015-1a01}
   - {type: variant, offset: 4, length: 1, content: 經, SBCK: 􅀴}
   - {type: punctuation, offset: 16, content: (, id: KR3e0029_krp_015-bkkpn1}
+  - {type: 'voice:problem', offset: 16, length: 0, id: KR3e0029_bkk_015-bkkvprob1, source: parens, bucket: front, code: unmatched-open, message: unmatched '(' at offset 16}
   - {type: punctuation, offset: 19, content: /, id: KR3e0029_krp_015-bkkpn2}
   - {type: substitution, offset: 19, original: 増, replacement: 增, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20766}}
   body:
@@ -17,6 +18,7 @@ markers:
       ', id: KR3e0029_krp_015-bkkkrnewl1}
   - {type: line-break, offset: 0, content: '', id: KR3e0029_SBCK_015-1a02}
   - {type: indent, offset: 0, content: 　　　　, id: KR3e0029_krp_015-bkkind1}
+  - {type: 'voice:problem', offset: 0, length: 0, id: KR3e0029_bkk_015-bkkvprob2, source: parens, bucket: body, code: stray-close, message: unexpected ')' at offset 0 with no matching '('}
   - {type: indent, offset: 1, content: 　, id: KR3e0029_krp_015-bkkind2}
   - {type: indent, offset: 2, content: 　, id: KR3e0029_krp_015-bkkind3}
   - {type: indent, offset: 3, content: 　, id: KR3e0029_krp_015-bkkind4}
@@ -1890,4 +1892,4 @@ markers:
 
       ', id: KR3e0029_krp_015-bkkkrnewl234}
   back: []
-hash: sha256:c394a1442cb51bde1603fb18e82a75c92206d141a7967ccb7b40889f2e7fd819
+hash: sha256:91171c1e9a1481de8ba7cc779f64ba148e7a0839592a1b3efe712593c38f3f6f

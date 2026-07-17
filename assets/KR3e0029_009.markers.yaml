@@ -1078,6 +1078,7 @@ markers:
       ', id: KR3e0029_krp_009-bkkkrnewl113}
   - {type: line-break, offset: 3036, content: '', id: KR3e0029_SBCK_009-7a07}
   - {type: punctuation, offset: 3039, content: (, id: KR3e0029_krp_009-bkkpn380}
+  - {type: 'voice:problem', offset: 3039, length: 10, id: KR3e0029_bkk_009-bkkvprob1, source: parens, bucket: body, code: expected-close, message: 'expected '')'' after ''('' at offset 3039, got ''('' at offset 3049'}
   - {type: variant, offset: 3043, length: 1, content: 熱, SBCK: 􅀬}
   - {type: 'kr:non-cjk', offset: 3047, content: '[', id: KR3e0029_krp_009-bkkkrnonc3}
   - {type: variant, offset: 3047, length: 5, content: 病丙穩禾疹, SBCK: 􅐊􅇙}
@@ -6685,4 +6686,4 @@ markers:
 
       ', id: KR3e0029_krp_009-bkkkrnewl820}
   back: []
-hash: sha256:e064ee857ace7164dc41ce1549446b450a1752e4939b33f52bf0147248fc0326
+hash: sha256:256f08da4db007222764ce8debd0fb80826249ea40fba7521e8de2109000d035

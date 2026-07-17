@@ -1060,6 +1060,7 @@ markers:
   - {type: substitution, offset: 969, original: 痒, replacement: 癢, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17349}}
   - {type: punctuation, offset: 971, content: ), id: KR3e0029_krp_002-bkkpn440}
   - {type: punctuation, offset: 973, content: (, id: KR3e0029_krp_002-bkkpn441}
+  - {type: 'voice:problem', offset: 973, length: 4, id: KR3e0029_bkk_002-bkkvprob1, source: parens, bucket: body, code: expected-close, message: 'expected '')'' after ''('' at offset 973, got ''('' at offset 977'}
   - {type: 'kr:non-cjk', offset: 975, content: '[', id: KR3e0029_krp_002-bkkkrnonc1}
   - {type: variant, offset: 975, length: 5, content: 病丙穩禾疹, SBCK: 􅐊􅇙}
   - {type: 'kr:non-cjk', offset: 976, content: '-', id: KR3e0029_krp_002-bkkkrnonc2}
@@ -13876,4 +13877,4 @@ markers:
 
       ', id: KR3e0029_krp_002-bkkkrnewl1325}
   back: []
-hash: sha256:17eccf5f017fb4a6bbc436de14125a99637173b0caa32c0ab5dc47b101b7f3a6
+hash: sha256:941cf752a38b66849c0b86855b3b5e37134970d98ff782b175722ecf598e9f69
