@@ -18,7 +18,7 @@ entity_encoding:
 assets:
   parts:
   - {seq: 0, filename: KR3e0029_000-SBCK.yaml, hash: 'sha256:8faf90a1fc0e3d047bc3e453420f99f46f290627c8a97db57fbf0c7bac25398a'}
-  - {seq: 1, filename: KR3e0029_001-SBCK.yaml, hash: 'sha256:ada8dd0ada7b719037029dd2515c439eb416750f6d0e0f9c146115b94873acb1'}
+  - {seq: 1, filename: KR3e0029_001-SBCK.yaml, hash: 'sha256:401d021603ce5769d88b85b95ed8ea7db0de763cce68cf5a5a0717f0cd4229e4'}
   - {seq: 2, filename: KR3e0029_002-SBCK.yaml, hash: 'sha256:376dffbdf641e356cf13f7c2e97583d17e4679562162c84168700ae9c4df9c99'}
   - {seq: 3, filename: KR3e0029_003-SBCK.yaml, hash: 'sha256:77c08c73eb6cbf2b09eaf446476f8e0dccc8bfea2bd21109ae4d94e09a1d13a2'}
   - {seq: 4, filename: KR3e0029_004-SBCK.yaml, hash: 'sha256:2b8861509823d6852abcc2949e1bb3b236f7ac4ab1f2467c0f197587d2526284'}
@@ -50,7 +50,7 @@ assets:
   - {seq: 30, filename: KR3e0029_030-SBCK.yaml, hash: 'sha256:4c71b1a3c080d7134048a3ef28809c90dc6a11d9da714052d98894ac324ba999'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR3e0029_000-SBCK.markers.yaml, hash: 'sha256:691c8ac239f3db41e91f13f153ddcecc8c9dc5cb0a4f3440eb6658a8ae61f94c'}
-  - {seq: 1, role: markers, filename: assets/KR3e0029_001-SBCK.markers.yaml, hash: 'sha256:d50464ee0c28905def07c774ba88061f7aa81046e98330199f6ad69e1b0ad502'}
+  - {seq: 1, role: markers, filename: assets/KR3e0029_001-SBCK.markers.yaml, hash: 'sha256:ccf340a5100d93395d12f748dd9767e76ed654f33cedbe2cf8a4ff2ef33f08a2'}
   - {seq: 2, role: markers, filename: assets/KR3e0029_002-SBCK.markers.yaml, hash: 'sha256:d80e116a854fafb3b84ff1ff1d046418bb465430b8c58ab64d16ccafe90e178c'}
   - {seq: 3, role: markers, filename: assets/KR3e0029_003-SBCK.markers.yaml, hash: 'sha256:03641910095ed33d7b29ace85455167ea00b12626e19280c2272e9564ff257ab'}
   - {seq: 4, role: markers, filename: assets/KR3e0029_004-SBCK.markers.yaml, hash: 'sha256:d04616c9bf5264417cb7063bc8d58cfb48a2f4f7a5502214a5a0c8906250c5f9'}
@@ -96,8 +96,8 @@ table_of_contents:
     marker_id: KR3e0029_SBCK_001-1a
     span:
     - body
-    - 0
-    - 14801
+    - 1164
+    - 15965
   label: juan 001
   type: section
   level: 1
@@ -391,4 +391,4 @@ table_of_contents:
   label: juan 030
   type: section
   level: 1
-hash: sha256:0d09eb22b942559a5f6164d06a46afc55fc30b1f09570663e10778a40c413a0b
+hash: sha256:d614ca3696ff1ac633716cd335e86a6a98be439d00d3a5a713af9061ac1cdabb
